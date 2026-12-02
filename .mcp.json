@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portless": {
+      "command": "pnpm",
+      "args": ["exec", "portless", "mcp"]
+    }
+  }
+}
