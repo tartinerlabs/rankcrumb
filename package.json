@@ -6,6 +6,7 @@
     "dev": "portless run --name rankcrumb next dev",
     "build": "next build",
     "analyze": "next build --analyze",
+    "analyse": "pnpm analyze",
     "vercel-build": "next build && pnpm db:migrate",
     "start": "next start",
     "lint": "biome check",
