@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "portless run --name rankcrumb next dev",
     "build": "next build",
-    "analyze": "next build --analyze",
-    "analyse": "pnpm analyze",
+    "build:analyze": "next build --analyze",
+    "build:analyse": "pnpm build:analyze",
     "vercel-build": "next build && pnpm db:migrate",
     "start": "next start",
     "lint": "biome check",
